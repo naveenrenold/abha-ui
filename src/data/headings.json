@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Home",
+    "href": "/",
+    "adminModule": false,
+    "customerModule": true
+  }
+]
