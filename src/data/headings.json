@@ -4,5 +4,23 @@
     "href": "/",
     "adminModule": false,
     "customerModule": true
+  },
+  {
+    "name": "Features",
+    "href": "/",
+    "adminModule": false,
+    "customerModule": true
+  },
+  {
+    "name": "About Us",
+    "href": "/",
+    "adminModule": false,
+    "customerModule": true
+  },
+  {
+    "name": "Contact Us",
+    "href": "/",
+    "adminModule": false,
+    "customerModule": true
   }
 ]

@@ -17,10 +17,6 @@ class httpClient {
 
   // api endpoints
   static GetForm = "form";
-  static GetProcess = "process";
-  static GetAttachments = "attachment";
-  static GetActivity = "activity";
-  static GetLocation = "location";
 
   // api defaults
   static defaultHeaders: RawAxiosRequestHeaders = {

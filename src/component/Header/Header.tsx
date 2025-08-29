@@ -285,11 +285,11 @@ function Header() {
           >
             <img
               alt="Image failed to load"
-              src="/favicon.svg"
+              src="public/favicon/favicon.svg"
               className="w-7 h-7 sm:w-10 sm:h-10"
             ></img>
           </IconButton>
-          <Typography variant="h5">Genuine Soft</Typography>
+          <Typography variant="h5">NuraCare</Typography>
           <Stack
             direction={"row"}
             spacing={1}
